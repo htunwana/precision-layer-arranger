@@ -1,0 +1,14 @@
+[
+  {
+    "id": "art_001",
+    "filename": "sea_01.jpg",
+    "title": "The Sea and Island",
+    "category": "paint"
+  },
+  {
+    "id": "art_002",
+    "filename": "lake_001.jpg",
+    "title": "The Lake",
+    "category": "colored pencil"
+  }
+]
